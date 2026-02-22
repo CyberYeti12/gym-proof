@@ -29,7 +29,7 @@ type FeedItem = {
   photos: string[];
 };
 
-const MONTHLY_GOAL = 15;
+const MONTHLY_GOAL = 16;
 
 function todayKey(): string {
   const d = new Date();
